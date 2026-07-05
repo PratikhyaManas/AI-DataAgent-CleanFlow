@@ -645,44 +645,6 @@ def process_single_dataset(
         }
 
 
-def build_ai_decision_summary_rows(all_results: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    rows: list[dict[str, Any]] = []
-    for result in all_results:
-        trace = result.get("planner_trace") or {}
-        decision = trace.get("decision") or {}
-        confidence = decision.get("confidence")
-        threshold = decision.get("confidence_threshold")
-        auto_apply_requested = bool(decision.get("auto_apply_requested", False))
-        auto_apply_applied = bool(decision.get("auto_apply_applied", False))
-        ai_enabled = trace != {}
-
-        if not ai_enabled:
-            reason = "ai_planner_disabled_or_not_executed"
-        elif auto_apply_applied:
-            reason = "applied"
-        elif auto_apply_requested:
-            if confidence is None:
-                reason = "skipped_missing_confidence"
-            else:
-                reason = "skipped_below_threshold"
-        else:
-            reason = "manual_review_only"
-
-        rows.append(
-            {
-                "dataset": result.get("dataset_name"),
-                "provider": trace.get("provider", ""),
-                "model": trace.get("model", ""),
-                "confidence": confidence,
-                "confidence_threshold": threshold,
-                "auto_apply_requested": auto_apply_requested,
-                "auto_apply_applied": auto_apply_applied,
-                "decision_reason": reason,
-            }
-        )
-    return rows
-
-
 def main() -> None:
     st.set_page_config(page_title="CleanFlow Data Agent", page_icon="🧼", layout="wide")
     apply_custom_styles()
@@ -925,6 +887,51 @@ def main() -> None:
         st.subheader("📊 Batch Summary")
         st.dataframe(pd.DataFrame(summary_rows), use_container_width=True)
 
+        ai_decision_rows: list[dict[str, Any]] = []
+        for result in all_results:
+            trace = result.get("planner_trace") or {}
+            decision = trace.get("decision") if isinstance(trace, dict) else None
+            provider = trace.get("provider") if isinstance(trace, dict) else None
+            model = trace.get("model") if isinstance(trace, dict) else None
+            confidence = result.get("ai_confidence")
+            threshold = result.get("ai_confidence_threshold")
+            auto_applied = bool(result.get("ai_auto_applied", False))
+
+            if decision is not None and isinstance(decision, dict):
+                confidence = decision.get("confidence", confidence)
+                threshold = decision.get("confidence_threshold", threshold)
+                auto_applied = bool(decision.get("auto_apply_applied", auto_applied))
+
+            skipped_reason = ""
+            if provider is None:
+                skipped_reason = "ai_planner_disabled_or_not_run"
+            elif auto_applied:
+                skipped_reason = "applied"
+            elif confidence is None:
+                skipped_reason = "confidence_missing"
+            elif threshold is None:
+                skipped_reason = "threshold_missing"
+            elif isinstance(confidence, (int, float)) and isinstance(threshold, (int, float)):
+                if float(confidence) < float(threshold):
+                    skipped_reason = "below_confidence_threshold"
+                else:
+                    skipped_reason = "auto_apply_not_requested"
+            else:
+                skipped_reason = "not_applied"
+
+            ai_decision_rows.append(
+                {
+                    "dataset": result["dataset_name"],
+                    "provider": provider or "",
+                    "model": model or "",
+                    "confidence": confidence,
+                    "applied": auto_applied,
+                    "reason": skipped_reason,
+                }
+            )
+
+        ai_decision_df = pd.DataFrame(ai_decision_rows)
+
         if show_rule_counters and not validation_only:
             st.subheader("📈 Per-Rule Rows Affected")
             for result in all_results:
@@ -1022,14 +1029,10 @@ def main() -> None:
                 )
             return
 
-        ai_decision_summary_rows = build_ai_decision_summary_rows(all_results)
-
         zip_buffer = BytesIO()
         with zipfile.ZipFile(zip_buffer, "w", zipfile.ZIP_DEFLATED) as zf:
             zf.writestr("summary.json", json.dumps(summary_rows, indent=2))
-            if ai_decision_summary_rows:
-                ai_decision_summary_df = pd.DataFrame(ai_decision_summary_rows)
-                zf.writestr("ai_decision_summary.csv", ai_decision_summary_df.to_csv(index=False))
+            zf.writestr("ai_decision_summary.csv", ai_decision_df.to_csv(index=False))
             for result in all_results:
                 safe_name = re.sub(r"[^a-zA-Z0-9._-]+", "_", result["dataset_name"])
                 base = f"outputs/{safe_name}"

@@ -66,7 +66,6 @@ Additional app features:
 - In-app data dictionary for expected schema and examples
 - Optional model-driven AI planner (mapping + rule + PII recommendations)
 - Planner trace export (prompt/response audit JSON)
-- Batch AI decision summary export (`ai_decision_summary.csv`) for governance reporting
 
 ### Model-Driven Workflow (Optional)
 
