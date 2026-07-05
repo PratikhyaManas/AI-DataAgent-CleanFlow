@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleanflow"
+version = "0.1.0"
+description = "CleanFlow data cleaning and preprocessing agent persona"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "numpy>=1.24,<1.25",
+  "pandas>=1.5,<2.1",
+  "streamlit>=1.30,<2.0",
+  "openpyxl>=3.1,<4.0",
+  "openai>=1.40,<2.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

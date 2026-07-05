@@ -1,0 +1,6 @@
+{
+  "include": ["src", "tests", "cleanflow_pipeline.py"],
+  "extraPaths": ["src"],
+  "typeCheckingMode": "basic",
+  "reportMissingTypeStubs": "none"
+}

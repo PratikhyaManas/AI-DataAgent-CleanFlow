@@ -1,0 +1,134 @@
+[
+  {
+    "step": "Remove exact duplicate rows",
+    "rationale": "Rows identical on every field except order_id are almost certainly double-submitted records rather than genuine repeat orders on the same day with identical amount, phone, notes, etc. Kept the first occurrence.",
+    "before": "520 rows",
+    "after": "508 rows",
+    "rows_affected": 12,
+    "timestamp": "2026-07-05T08:20:02"
+  },
+  {
+    "step": "Remove near-duplicate rows (case/whitespace-insensitive email+name match)",
+    "rationale": "Some rows represented the same customer with only email capitalization or trailing whitespace differing. These are flagged as near-duplicates rather than merged, since order-specific fields (amount, date) may differ and merging would require a business decision on which order to keep.",
+    "before": "508 rows",
+    "after": "500 rows",
+    "rows_affected": 8,
+    "timestamp": "2026-07-05T08:20:02"
+  },
+  {
+    "step": "Standardize customer_name (trim, collapse whitespace, title case)",
+    "rationale": "Names had inconsistent leading/trailing spaces and mixed case (e.g. ALL CAPS, all lowercase).",
+    "before": [
+      "Nina Weber",
+      "Nina Wagner",
+      "Sofia M\u00fcller"
+    ],
+    "after": [
+      "Nina Weber",
+      "Nina Wagner",
+      "Sofia M\u00fcller"
+    ],
+    "rows_affected": 500,
+    "timestamp": "2026-07-05T08:20:02"
+  },
+  {
+    "step": "Standardize email (trim, lowercase)",
+    "rationale": "Email is a natural key for customer identity; case should not create false distinctions.",
+    "before": "mixed case",
+    "after": "lowercase",
+    "rows_affected": 500,
+    "timestamp": "2026-07-05T08:20:02"
+  },
+  {
+    "step": "Flag structurally invalid emails (new column: email_valid)",
+    "rationale": "Emails lacking a valid domain suffix (e.g. 'user@example' instead of 'user@example.com') are flagged rather than deleted or guessed, since the correct value cannot be inferred.",
+    "before": "n/a",
+    "after": "23 flagged invalid",
+    "rows_affected": 23,
+    "timestamp": "2026-07-05T08:20:02"
+  },
+  {
+    "step": "Normalize country names to canonical form",
+    "rationale": "Country field contained inconsistent variants of the same country (e.g. 'DE', 'Germany', 'GERMANY', 'Deutschland' all mean Germany). Mapped known variants to a canonical English name.",
+    "before": "15 distinct raw values",
+    "after": "3 distinct canonical values",
+    "rows_affected": 473,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Leave missing 'country' values unchanged (no imputation)",
+    "rationale": "Country is a categorical field with no reliable proxy in this dataset (no IP, address, or phone-country-code field available). Imputing a mode value would fabricate customer data. Recommend follow-up data collection.",
+    "before": "27 missing",
+    "after": "27 missing (unchanged)",
+    "rows_affected": 0,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Standardize phone missing-value representation ('N/A' -> NaN); no imputation",
+    "rationale": "Phone numbers cannot be validly imputed. Standardized the missing-value sentinel for consistency.",
+    "before": "39 missing/N/A",
+    "after": "39 missing (NaN)",
+    "rows_affected": 39,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Parse order_date from 5 mixed formats into a single datetime dtype",
+    "rationale": "Source data mixed ISO (YYYY-MM-DD), US (MM-DD-YYYY), European (DD/MM/YYYY, DD.MM.YYYY) and slash-ISO (YYYY/MM/DD) formats. Parsed each against all known formats; values that still fail to parse are set to NaT rather than guessed.",
+    "before": "19 missing (string)",
+    "after": "19 missing (datetime, NaT)",
+    "rows_affected": 0,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Convert order_amount to numeric (strip thousands separators, 'N/A' -> NaN)",
+    "rationale": "Amounts were stored as mixed strings (plain numbers and comma-formatted, e.g. '1,234.56') plus the sentinel 'N/A'.",
+    "before": "dtype=str, 18 missing/N-A",
+    "after": "dtype=float64, 18 missing (NaN)",
+    "rows_affected": 500,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Flag order_amount outliers via IQR method (new column: order_amount_outlier)",
+    "rationale": "IQR bounds computed as [-1.67, 168.04] (Q1=61.97, Q3=104.39, IQR=42.43). Values outside this range are flagged for manual review rather than removed automatically -- some may be large legitimate bulk orders, others likely data-entry errors (e.g. an extra digit).",
+    "before": "not flagged",
+    "after": "16 rows flagged",
+    "rows_affected": 16,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Flag invalid (negative) quantity values (new column: quantity_invalid)",
+    "rationale": "Negative order quantities are not physically meaningful for this business process. Flagged rather than deleted/clamped, since the correct value (refund? typo? should be positive equivalent?) cannot be inferred without domain input.",
+    "before": "not flagged",
+    "after": "20 rows flagged",
+    "rows_affected": 20,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Normalize is_returning_customer to boolean dtype",
+    "rationale": "Field contained 12+ equivalent string representations of true/false (e.g. 'Yes','y','1','TRUE').",
+    "before": "14 distinct raw values",
+    "after": "boolean (True/False/NaN)",
+    "rows_affected": 500,
+    "timestamp": "2026-07-05T08:20:03"
+  },
+  {
+    "step": "Clean notes field (strip HTML tags, collapse whitespace, normalize empty/N-A to NaN)",
+    "rationale": "Free-text field contained HTML markup, inconsistent whitespace, and multiple representations of 'no note'.",
+    "before": [
+      "customer called re: delivery \ud83d\ude0a",
+      NaN,
+      NaN,
+      "Gift wrap requested",
+      NaN
+    ],
+    "after": [
+      "customer called re: delivery \ud83d\ude0a",
+      NaN,
+      NaN,
+      "Gift wrap requested",
+      NaN
+    ],
+    "rows_affected": 500,
+    "timestamp": "2026-07-05T08:20:03"
+  }
+]

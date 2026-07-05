@@ -1,0 +1,521 @@
+order_id,customer_name,email,phone,country,order_date,order_amount,quantity,is_returning_customer,notes
+ORD-1017,Nina Weber,nina.weber17@example.com,+49 672 2257772,United States,2025/02/20,4351.37,2,n,customer called re: delivery 😊
+ORD-1058,Nina Wagner,nina.wagner58@example.com,+49 772 8610783,Deutschland,2025-03-21,81.44,2,false,
+ORD-1241,Sofia Müller,sofia.muller241@example.com,+49 235 6432350,US,01-24-2024,79.37,1,no,
+ORD-1354,emma schulz,EMMA.SCHULZ354@EXAMPLE.COM,+49 238 1237622,FR,07-30-2024,169.28,8,true,Gift wrap requested
+ORD-1112,Laura Müller,laura.muller112@example.com,,France,17.02.2024,94.36,2,1,N/A
+ORD-1297,  FELIX SCHULZ  ,felix.schulz297@example.com,+49 946 4676298,FR,01/03/2024,N/A,7,no,N/A
+ORD-1190,Felix Müller,felix.muller190@example.com,+49 657 8911193,Fr.,2024/08/26,77.42,6,NO,Gift wrap requested
+ORD-1434,Felix Müller,felix.muller434@example.com,+49 438 8114566,De,2024/11/05,91.86,6,NO,  Leave at front door  
+ORD-1429,Lea Schulz,lea.schulz429@example.com,+49 482 9414539,France,03/07/2024,N/A,2,n,customer called re: delivery 😊
+ORD-1249,nina koch,nina.koch249@example.com,+49 425 7607252,Germany,02-10-2025,110.65,5,YES,Gift wrap requested
+ORD-1011,  ANNA WEBER  ,anna.weber11@example,+49 429 9707586,france,24/07/2024,60.59,3,NO,
+ORD-1028,Clara Koch,clara.koch28@example.com,+49 475 8326182,FR,09.06.2024,74.11,2,0,N/A
+ORD-1252,Clara Schulz,clara.schulz252@example.com,+49 126 7623060,De,22/06/2024,87.51,-1,No,customer called re: delivery 😊
+ORD-1291,Sofia Weber,sofia.weber291@example.com,+49 373 3001250,US,2024/10/03,9.95,8,false,<b>Urgent</b>
+ORD-1135,  EMMA BECKER  ,emma.becker135@example.com,+49 644 9820419,France,04.02.2025,40.53,3,false,  Leave at front door  
+ORD-1461,Jonas Fischer,jonas.fischer461@example.com,+49 920 3347362,France,25.09.2024,84.74,-1,NO,N/A
+ORD-1358,Lukas Schmidt,lukas.schmidt358@example.com,+49 848 6180705,U.S.A.,29/03/2024,76.70,5,yes,
+ORD-1460,Max Weber,max.weber460@example.com,+49 156 2335638,usa,,105.84,4,0,  Leave at front door  
+ORD-1242,Jonas Fischer,jonas.fischer242@example.com,+49 926 1808387,germany,05/01/2024,108.33,8,yes,  Leave at front door  
+ORD-1442,Jonas Wagner,jonas.wagner442@example,+49 734 5906057,U.S.A.,05-30-2024,81.73,4,n,customer called re: delivery 😊
+ORD-1485,  SOFIA SCHULZ  ,sofia.schulz485@example.com,+49 277 4556450,USA,25.05.2024,101.9,2,y,  Leave at front door  
+ORD-1302,max richter,max.richter302@example.com,+49 323 3997795,usa,02.05.2024,75.46,1,no,<b>Urgent</b>
+ORD-1015,Nina Koch,nina.koch15@example.com,,De,18.01.2025,91.96,8,NO,N/A
+ORD-1108,Laura Hoffmann,laura.hoffmann108@example.com,+49 185 6596846,USA,12-28-2024,106.92,5,No,customer called re: delivery 😊
+ORD-1490,Lukas Müller,lukas.muller490@example.com,+49 162 4805277,france,28.08.2024,94.68,6,,
+ORD-1068,Lukas Hoffmann,lukas.hoffmann68@example.com,,De,06/02/2025,112.48,1,False,Gift wrap requested
+ORD-1198,Noah Fischer,noah.fischer198@example.com,+49 470 1666274,Deutschland,31/01/2025,123.23,2,1,<b>Urgent</b>
+ORD-1074,Noah Hoffmann,noah.hoffmann74@example.com,+49 476 1058599,GERMANY,2025-04-28,141.31,2,No,customer called re: delivery 😊
+ORD-1162,laura richter,laura.richter162@example.com,+49 164 8816683,Deutschland,24.02.2025,96.0,1,n,
+ORD-1195,Max Schmidt,max.schmidt195@example.com,+49 359 8393229,United States,01/01/2025,35.45,3,yes,  Leave at front door  
+ORD-1127,Lea Schulz,lea.schulz127@example.com,0365-9714792,USA,17/08/2024,3058.8,1,0,
+ORD-1492,Felix Koch,felix.koch492@example.com,0316-4056652,USA,2024-06-29,94.91,3,false,customer called re: delivery 😊
+ORD-1104,Emma Becker,emma.becker104@example.com,+49 862 5403276,FR,2024-11-22,109.84,5,true,  Leave at front door  
+ORD-1482,Max Becker,max.becker482@example.com,+49 217 4481525,U.S.A.,04-09-2024,84.6,2,n,  Leave at front door  
+ORD-1038,Lea Weber,lea.weber38@example.com,0258-5168852,USA,04/03/2025,87.16,5,No,Gift wrap requested
+ORD-1102,Felix Schulz,felix.schulz102@example.com,+49 366 8134766,Fr.,04-19-2025,102.48,8,False,Gift wrap requested
+ORD-1125,  PAUL WEBER  ,paul.weber125@example.com,0672-2104664,usa,2024/03/01,133.13,1,False,  Leave at front door  
+ORD-9004,lea wagner  ,LEA.WAGNER323@EXAMPLE.COM,+49 259 1816258,United States,2024-12-05,96.23,6,NO,<b>Urgent</b>
+ORD-1133,  FELIX WAGNER  ,felix.wagner133@example.com,+49 278 1131153,Germany,31/03/2025,100.64,9,NO,N/A
+ORD-1113,Mia Schulz,mia.schulz113@example.com,+49 607 1070682,De,2024-10-13,16.26,7,0,
+ORD-1365,Clara Schmidt,clara.schmidt365@example.com,+49 474 4552046,U.S.A.,06-09-2024,129.62,7,n,  Leave at front door  
+ORD-1467,laura wagner,laura.wagner467@example.com,+49 687 2567783,usa,2024/12/02,109.73,8,No,<b>Urgent</b>
+ORD-1081,  SOFIA FISCHER  ,sofia.fischer81@example.com,+49 312 9951230,US,2025/01/08,140.11,9,YES,<b>Urgent</b>
+ORD-1082,lea fischer,lea.fischer82@example.com,+49 194 8934691,usa,03.02.2024,73.95,4,false,Gift wrap requested
+ORD-1281,Liam Becker,liam.becker281@example.com,+49 454 7920259,Fr.,03-06-2024,95.1,3,false,Gift wrap requested
+ORD-1255,Paul Wagner,paul.wagner255@example.com,+49 213 7987735,Germany,2024/03/12,52.2,1,No,
+ORD-1230,Liam Becker,liam.becker230@example.com,0509-3374609,france,15.09.2024,118.39,1,No,N/A
+ORD-1437,Noah Richter,noah.richter437@example.com,+49 187 5608467,,18.04.2025,93.1,3,y,customer called re: delivery 😊
+ORD-1211,Felix Fischer,felix.fischer211@example.com,+49 366 7977586,US,22/07/2024,80.74,2,no,customer called re: delivery 😊
+ORD-1413,Clara Becker,clara.becker413@example.com,+49 249 5505834,FR,27/12/2024,87.92,8,False,customer called re: delivery 😊
+ORD-1440,Jonas Wagner,jonas.wagner440@example.com,0487-4279946,USA,2024/01/18,69.2,4,True,  Leave at front door  
+ORD-1307,Laura Wagner,LAURA.WAGNER307@EXAMPLE.COM,+49 956 2320424,US,03-22-2024,102.69,9,False,<b>Urgent</b>
+ORD-1226,Lea Richter,lea.richter226@example.com,0266-2540769,france,08/10/2024,129.95,4,yes,Gift wrap requested
+ORD-1370,Lukas Fischer,lukas.fischer370@example.com,0839-4079842,usa,2024-03-25,77.68,1,YES,  Leave at front door  
+ORD-1385,  SOFIA WEBER  ,sofia.weber385@example.com,+49 537 6572617,France,2024-05-10,N/A,3,false,customer called re: delivery 😊
+ORD-1128,Noah Schulz,noah.schulz128@example.com,+49 371 5639989,USA,04.04.2025,93.29,5,YES,customer called re: delivery 😊
+ORD-1131,Noah Richter,noah.richter131@example.com,+49 181 7126552,Fr.,,100.9,3,False,Gift wrap requested
+ORD-1320,Lukas Hoffmann,lukas.hoffmann320@example.com,,U.S.A.,06-08-2024,53.75,7,n,Gift wrap requested
+ORD-1145,Lukas Koch,lukas.koch145@example.com,+49 264 4387391,France,2025-05-05,65.37,5,True,
+ORD-1165,Felix Richter,felix.richter165@example.com,+49 843 7355482,USA,2025/03/04,N/A,7,yes,
+ORD-1300,Laura Müller,laura.muller300@example.com,+49 320 8910980,,2024/12/21,5986.26,6,n,customer called re: delivery 😊
+ORD-1466,Mia Hoffmann,mia.hoffmann466@example.com,,france,01.04.2024,127.04,2,True,customer called re: delivery 😊
+ORD-1219,Mia Schulz,mia.schulz219@example.com,+49 311 6044224,FR,06-11-2024,99.46,3,y,  Leave at front door  
+ORD-1421,Paul Wagner,paul.wagner421@example.com,+49 518 5069566,Fr.,2024/01/03,92.51,9,false,<b>Urgent</b>
+ORD-1270,Laura Schmidt,laura.schmidt270@example.com,+49 872 9851770,germany,01/04/2025,50.14,4,1,<b>Urgent</b>
+ORD-1334,Felix Schulz,felix.schulz334@example.com,N/A,USA,05.03.2024,76.78,7,true,
+ORD-1269,Liam Weber,liam.weber269@example.com,+49 964 3388469,germany,2024/03/30,128.13,9,1,<b>Urgent</b>
+ORD-1263,Max Wagner,max.wagner263@example.com,0328-6577161,US,11-01-2024,52.49,5,,  Leave at front door  
+ORD-1138,Mia Schulz,mia.schulz138@example.com,+49 853 5018951,france,2024-01-21,61.92,2,True,N/A
+ORD-1340,  NOAH RICHTER  ,noah.richter340@example.com,+49 120 5853159,Germany,19.07.2024,84.96,9,,
+ORD-1248,Liam Schmidt,liam.schmidt248@example.com,+49 508 9714351,United States,2024/10/28,138.56,1,false,customer called re: delivery 😊
+ORD-1041,Felix Schmidt,felix.schmidt41@example.com,0544-2694026,Fr.,06-13-2024,95.71,7,True,Gift wrap requested
+ORD-1052,Sofia Hoffmann,sofia.hoffmann52@example.com,+49 923 9776396,France,2024-04-25,56.05,2,True,<b>Urgent</b>
+ORD-1311,Lukas Weber,lukas.weber311@example.com,+49 578 6944023,DE,2024-04-03,250,2,y,
+ORD-1231,Clara Fischer,clara.fischer231@example.com,+49 145 8667872,Germany,2024/02/25,83.29,-1,yes,N/A
+ORD-1044,  PAUL FISCHER  ,paul.fischer44@example.com,+49 120 2363484,DE,,54.53,5,1,Gift wrap requested
+ORD-1059,Lea Koch,lea.koch59@example,+49 566 5225907,United States,06-06-2024,91.58,4,Yes,N/A
+ORD-1468,  ANNA SCHULZ  ,anna.schulz468@example.com,+49 305 7908649,France,26/12/2024,107.36,7,Yes,Gift wrap requested
+ORD-1372,Felix Becker,felix.becker372@example,+49 836 1391041,Fr.,02-16-2024,80.05,5,True,
+ORD-1497,Emma Müller,emma.muller497@example.com,+49 936 4284630,USA,2024-09-05,75.54,1,0,
+ORD-1327,Sofia Weber,sofia.weber327@example.com,+49 763 4547994,france,20.07.2024,95.58,2,,  Leave at front door  
+ORD-1067,Emma Becker,emma.becker67@example.com,0555-9347520,germany,13.12.2024,48.44,4,No,Gift wrap requested
+ORD-9001,Lea Müller  ,LEA.MULLER332@EXAMPLE.COM,+49 117 8986169,france,12/06/2024,128.27,2,YES,Gift wrap requested
+ORD-1363,Liam Wagner,liam.wagner363@example.com,+49 146 4318630,germany,2024/12/02,52.08,3,False,N/A
+ORD-1240,Jonas Schmidt,jonas.schmidt240@example.com,+49 143 5452908,Fr.,,98.43,2,YES,<b>Urgent</b>
+ORD-1088,Anna Becker,anna.becker88@example.com,+49 453 8453959,Deutschland,07/06/2024,86.59,7,YES,  Leave at front door  
+ORD-1368,Liam Weber,liam.weber368@example.com,,France,2024-02-03,98.51,3,yes,Gift wrap requested
+ORD-1480,Emma Schulz,emma.schulz480@example.com,+49 830 4323991,De,09/09/2024,46.41,5,False,Gift wrap requested
+ORD-1449,  CLARA FISCHER  ,clara.fischer449@example.com,+49 879 2147462,De,19/12/2024,39.56,2,y,N/A
+ORD-1016,Nina Wagner,nina.wagner16@example.com,+49 856 4487305,Deutschland,2025-03-25,5557.14,3,Yes,
+ORD-1405,mia richter,mia.richter405@example.com,+49 457 8153294,germany,2024-10-19,85.8,6,n,<b>Urgent</b>
+ORD-1137,jonas becker,jonas.becker137@example.com,+49 934 2082075,De,2025/01/21,117.68,8,1,Gift wrap requested
+ORD-1379,Jonas Müller,jonas.muller379@example.com,+49 687 2616113,Germany,12/08/2024,88.32,2,,<b>Urgent</b>
+ORD-1391,Mia Schmidt,mia.schmidt391@example.com,+49 522 8470334,US,2024-08-26,77.3,5,true,customer called re: delivery 😊
+ORD-1068,Lukas Hoffmann,lukas.hoffmann68@example.com,,De,06/02/2025,112.48,1,False,Gift wrap requested
+ORD-1103,Sofia Wagner,sofia.wagner103@example.com,+49 532 7932610,FR,06-13-2024,98.17,9,1,
+ORD-1234,Jonas Richter,JONAS.RICHTER234@EXAMPLE.COM,+49 101 3609936,USA,26.02.2024,53.95,2,true,<b>Urgent</b>
+ORD-1430,Anna Richter,anna.richter430@example.com,+49 206 8930876,Fr.,,64.75,1,NO,customer called re: delivery 😊
+ORD-1348,Lea Schmidt,LEA.SCHMIDT348@EXAMPLE.COM,+49 360 3748434,GERMANY,05-08-2024,98.34,4,no,<b>Urgent</b>
+ORD-1205,Max Müller,max.muller205@example.com,,DE,2024/01/15,N/A,7,Yes,Gift wrap requested
+ORD-1186,  NOAH SCHMIDT  ,noah.schmidt186@example.com,0404-3848212,DE,05.04.2024,80.21,6,n,Gift wrap requested
+ORD-1160,noah hoffmann,noah.hoffmann160@example.com,+49 552 7600526,france,2024/09/17,N/A,3,true,N/A
+ORD-1390,  FELIX HOFFMANN  ,felix.hoffmann390@example.com,+49 681 8003473,US,26/03/2024,80.77,1,no,
+ORD-1117,  LAURA BECKER  ,LAURA.BECKER117@EXAMPLE.COM,+49 476 9294610,Fr.,2025/01/22,109.41,7,Yes,Gift wrap requested
+ORD-1274,Max Schmidt,max.schmidt274@example.com,,Fr.,03-27-2025,62.41,8,No,
+ORD-1238,Laura Becker,LAURA.BECKER238@EXAMPLE.COM,+49 317 9227561,FR,08-27-2024,57.31,4,YES,
+ORD-1032,Clara Hoffmann,clara.hoffmann32@example.com,,usa,30.10.2024,41.59,4,False,N/A
+ORD-1122,Laura Weber,laura.weber122@example.com,+49 597 9541594,Fr.,04-13-2025,91.07,6,y,N/A
+ORD-1476,Max Becker,MAX.BECKER476@EXAMPLE.COM,+49 839 7476822,U.S.A.,11-20-2024,73.14,9,true,  Leave at front door  
+ORD-1210,Emma Schulz,emma.schulz210@example.com,+49 745 4823995,germany,07/02/2025,146.58,6,False,customer called re: delivery 😊
+ORD-1382,Jonas Schmidt,jonas.schmidt382@example.com,+49 359 3267224,germany,01-02-2025,55.45,7,true,
+ORD-1178,max becker,max.becker178@example.com,+49 543 1125165,De,,N/A,8,yes,<b>Urgent</b>
+ORD-1203,Laura Weber,laura.weber203@example.com,N/A,Germany,25/01/2024,66.58,1,Yes,N/A
+ORD-1287,Jonas Fischer,jonas.fischer287@example.com,,Germany,09-04-2024,26.24,3,no,
+ORD-1289,Anna Weber,anna.weber289@example.com,0910-1947021,Deutschland,05-07-2025,51.67,4,false,
+ORD-1489,  MAX FISCHER  ,max.fischer489@example.com,+49 214 7363742,De,10-02-2024,52.85,2,No,
+ORD-1169,  SOFIA WAGNER  ,sofia.wagner169@example.com,+49 734 7777695,Deutschland,12.07.2024,87.98,4,Yes,
+ORD-9007,Clara Hoffmann  ,CLARA.HOFFMANN153@EXAMPLE.COM,+49 467 8561033,US,,22.81,6,,
+ORD-1419,Sofia Hoffmann,sofia.hoffmann419@example.com,+49 711 9220857,Germany,08.10.2024,78.46,4,false,
+ORD-1326,Lukas Fischer,lukas.fischer326@example.com,+49 371 4250670,germany,18/04/2025,138.83,7,false,customer called re: delivery 😊
+ORD-1119,Nina Schmidt,nina.schmidt119@example.com,+49 343 8157005,USA,01.07.2024,80.57,3,,<b>Urgent</b>
+ORD-1331,Clara Richter,clara.richter331@example.com,+49 700 2181654,germany,23.11.2024,107.69,3,,N/A
+ORD-1084,Sofia Wagner,sofia.wagner84@example.com,+49 229 9237401,US,,98.04,2,true,
+ORD-1374,Lukas Weber,lukas.weber374@example.com,+49 553 5849122,USA,2025/01/10,136.56,3,True,<b>Urgent</b>
+ORD-1371,Nina Koch,nina.koch371@example.com,+49 873 3415719,U.S.A.,02-15-2025,77.11,5,True,  Leave at front door  
+ORD-1228,Clara Schmidt,clara.schmidt228@example.com,+49 489 2257016,,18.01.2024,17.45,-1,YES,  Leave at front door  
+ORD-1062,Lukas Müller,lukas.muller62@example.com,,United States,2025/02/19,79.61,7,true,
+ORD-1156,Liam Becker,liam.becker156@example.com,+49 682 6284350,USA,22/11/2024,103.58,-1,Yes,customer called re: delivery 😊
+ORD-1367,Lea Schmidt,lea.schmidt367@example.com,0890-9241578,USA,,74.16,3,No,
+ORD-1191,Mia Hoffmann,mia.hoffmann191@example.com,+49 912 5635709,United States,26.12.2024,50.31,6,y,N/A
+ORD-1187,Anna Wagner,anna.wagner187@example.com,+49 933 7217198,germany,2024-08-12,90.64,2,false,Gift wrap requested
+ORD-1060,nina richter,nina.richter60@example.com,+49 694 4691978,GERMANY,2024-07-05,97.86,7,Yes,customer called re: delivery 😊
+ORD-1330,Laura Schmidt,laura.schmidt330@example.com,0495-3326843,Germany,2024/03/03,95.21,3,n,Gift wrap requested
+ORD-1106,Nina Müller,nina.muller106@example.com,+49 760 1316324,Germany,,108.47,5,false,customer called re: delivery 😊
+ORD-1056,Mia Müller,mia.muller56@example.com,+49 941 2626317,Germany,2024/03/23,71.35,3,false,<b>Urgent</b>
+ORD-1486,  SOFIA WEBER  ,sofia.weber486@example.com,+49 893 7548862,France,15.01.2025,108.33,8,YES,
+ORD-1158,Paul Fischer,paul.fischer158@example.com,+49 662 5737389,Deutschland,29/06/2024,91.69,8,n,
+ORD-1057,Mia Fischer,mia.fischer57@example.com,+49 491 9724358,USA,11/05/2025,90.18,1,YES,<b>Urgent</b>
+ORD-1387,Laura Richter,laura.richter387@example.com,+49 446 7791372,usa,05-15-2024,97.52,2,0,  Leave at front door  
+ORD-1176,Lukas Schulz,lukas.schulz176@example.com,+49 915 9466498,Deutschland,2024/01/23,38.03,2,yes,  Leave at front door  
+ORD-1089,  LEA FISCHER  ,lea.fischer89@example.com,+49 886 8133860,De,2025-03-01,94.49,5,False,N/A
+ORD-1285,Noah Becker,noah.becker285@example.com,+49 569 1513417,usa,22.08.2024,83.6,2,y,
+ORD-1025,Jonas Richter,jonas.richter25@example,+49 131 3105455,United States,02-14-2025,99.91,1,no,N/A
+ORD-1115,  JONAS RICHTER  ,jonas.richter115@example.com,0639-2252218,DE,10/04/2025,102.73,8,0,N/A
+ORD-1140,Nina Richter,nina.richter140@example.com,0865-5039026,USA,18/03/2024,40.58,1,False,N/A
+ORD-1425,  PAUL HOFFMANN  ,paul.hoffmann425@example.com,+49 967 1690310,Deutschland,2025/04/26,65.16,8,False,Gift wrap requested
+ORD-1032,Clara Hoffmann,clara.hoffmann32@example.com,,usa,30.10.2024,41.59,4,False,N/A
+ORD-1383,Laura Fischer,laura.fischer383@example.com,+49 595 4455594,U.S.A.,18.02.2025,139.05,5,False,<b>Urgent</b>
+ORD-1154,Paul Schmidt,paul.schmidt154@example.com,0132-3688041,De,28.07.2024,143.12,2,1,N/A
+ORD-1171,Felix Becker,felix.becker171@example.com,+49 247 7403546,germany,2024-03-23,111.93,9,0,customer called re: delivery 😊
+ORD-1311,Lukas Weber,lukas.weber311@example.com,+49 578 6944023,DE,2024-04-03,250,2,y,
+ORD-1283,Max Hoffmann,max.hoffmann283@example.com,+49 188 5255918,GERMANY,11/01/2025,87.52,4,No,  Leave at front door  
+ORD-1458,  MIA WEBER  ,MIA.WEBER458@EXAMPLE.COM,+49 563 6978432,Deutschland,04-13-2025,42.71,1,1,customer called re: delivery 😊
+ORD-1167,Liam Schulz,liam.schulz167@example.com,+49 428 5515700,DE,2025/04/24,157.61,5,true,<b>Urgent</b>
+ORD-1407,Clara Richter,clara.richter407@example.com,0629-6196642,france,28/06/2024,N/A,4,True,customer called re: delivery 😊
+ORD-1478,Laura Schmidt,laura.schmidt478@example.com,+49 412 4914770,DE,11-27-2024,113.89,9,False,  Leave at front door  
+ORD-1197,Liam Müller,liam.muller197@example.com,+49 986 8738455,DE,2024-08-20,31.75,3,true,N/A
+ORD-1129,  ANNA KOCH  ,anna.koch129@example.com,+49 199 4518337,France,13/05/2025,86.63,7,yes,<b>Urgent</b>
+ORD-1498,Laura Hoffmann,laura.hoffmann498@example.com,+49 879 6612439,DE,05-14-2025,5,4,True,
+ORD-1124,Felix Weber,felix.weber124@example.com,+49 745 8617030,France,2025/04/20,101.62,3,true,customer called re: delivery 😊
+ORD-1202,clara fischer,clara.fischer202@example.com,+49 795 1073122,GERMANY,08.03.2025,46.52,4,True,
+ORD-1357,Emma Schulz,emma.schulz357@example.com,+49 895 3012429,FR,11-27-2024,43.06,7,false,Gift wrap requested
+ORD-1292,Laura Schmidt,LAURA.SCHMIDT292@EXAMPLE.COM,+49 860 7686658,France,11-04-2024,68.27,5,,
+ORD-1271,Lea Schulz,lea.schulz271@example.com,+49 522 8919960,Deutschland,2025-01-01,85.87,6,false,customer called re: delivery 😊
+ORD-1099,  PAUL MÜLLER  ,paul.muller99@example.com,+49 225 4902567,Fr.,26.08.2024,94.84,6,,
+ORD-1487,Jonas Weber,JONAS.WEBER487@EXAMPLE.COM,N/A,Fr.,2024-06-27,N/A,8,NO,
+ORD-1426,Max Hoffmann,max.hoffmann426@example.com,+49 268 9379824,U.S.A.,2024/10/24,86.6,6,0,
+ORD-1181,Sofia Fischer,sofia.fischer181@example.com,+49 585 8930671,Germany,18/06/2024,96.55,3,y,
+ORD-1431,nina koch,nina.koch431@example.com,+49 355 7354915,france,2024-05-31,140.09,1,yes,
+ORD-1341,Lea Schulz,lea.schulz341@example.com,+49 648 4263058,Fr.,,109.17,8,Yes,  Leave at front door  
+ORD-1147,Paul Wagner,paul.wagner147@example.com,+49 230 3234605,Deutschland,18/04/2025,74.72,4,True,  Leave at front door  
+ORD-1212,Laura Richter,laura.richter212@example.com,+49 616 2680218,Fr.,2025-05-13,46.88,7,n,<b>Urgent</b>
+ORD-1377,Felix Becker,felix.becker377@example,+49 258 2460557,US,28/03/2024,115.91,1,0,<b>Urgent</b>
+ORD-1362,Lea Fischer,lea.fischer362@example.com,+49 386 3672795,Fr.,08-18-2024,103.42,-1,false,Gift wrap requested
+ORD-1267,Jonas Schulz,JONAS.SCHULZ267@EXAMPLE.COM,0567-4852085,GERMANY,2024-07-22,66.16,7,no,N/A
+ORD-1262,Max Schmidt,max.schmidt262@example.com,+49 116 1467208,usa,24.10.2024,116.78,8,NO,  Leave at front door  
+ORD-1261,Lukas Becker,lukas.becker261@example.com,+49 364 4091513,Deutschland,2024/11/27,31.4,-1,False,customer called re: delivery 😊
+ORD-1484,Laura Koch,laura.koch484@example.com,+49 199 1897653,germany,2025-04-23,73.28,3,YES,
+ORD-1109,Noah Schulz,noah.schulz109@example.com,+49 941 7510747,United States,2024/03/09,49.84,2,false,N/A
+ORD-1288,nina becker,nina.becker288@example.com,+49 326 2218729,USA,2024-05-27,81.9,3,Yes,
+ORD-1004,Mia Schulz,mia.schulz4@example.com,+49 854 5053472,United States,2024-09-07,108.33,4,YES,  Leave at front door  
+ORD-1204,Mia Schulz,mia.schulz204@example.com,,US,05.03.2025,85.96,9,,  Leave at front door  
+ORD-1360,  EMMA BECKER  ,emma.becker360@example.com,+49 686 1011226,De,11.05.2025,121.79,1,YES,  Leave at front door  
+ORD-1083,Felix Wagner,felix.wagner83@example.com,+49 231 2730711,U.S.A.,02-16-2025,55.39,9,,
+ORD-1272,Lea Becker,lea.becker272@example.com,+49 440 4717007,US,2024-09-15,121.43,6,0,Gift wrap requested
+ORD-1054,Lukas Becker,lukas.becker54@example.com,+49 826 9668905,Fr.,07.06.2024,112.95,6,YES,
+ORD-1273,Mia Richter,mia.richter273@example.com,+49 757 5805481,Deutschland,26.01.2025,6592.16,4,YES,N/A
+ORD-1085,Paul Becker,paul.becker85@example.com,+49 355 6196740,USA,17.03.2024,43.75,-1,Yes,<b>Urgent</b>
+ORD-1463,Paul Richter,paul.richter463@example.com,+49 876 6623841,United States,2025/04/19,126.04,-1,No,
+ORD-1180,Lukas Fischer,lukas.fischer180@example.com,+49 785 6524472,USA,2024/01/30,54.74,7,y,N/A
+ORD-1139,Emma Richter,emma.richter139@example.com,+49 212 7276365,Deutschland,09-09-2024,125.61,5,false,
+ORD-1245,Emma Wagner,emma.wagner245@example.com,N/A,United States,03/01/2024,112.93,5,YES,<b>Urgent</b>
+ORD-1469,Liam Schmidt,liam.schmidt469@example.com,+49 942 7867167,GERMANY,2024-04-03,58.95,6,0,  Leave at front door  
+ORD-1244,Paul Müller,paul.muller244@example.com,+49 317 1799739,usa,2024/10/11,54.38,7,no,<b>Urgent</b>
+ORD-1075,Paul Fischer,paul.fischer75@example.com,+49 938 7644929,GERMANY,06.02.2025,41.1,6,n,
+ORD-1493,Liam Fischer,liam.fischer493@example.com,+49 520 4090201,Fr.,2024/07/15,21.78,9,0,
+ORD-1048,Clara Richter,CLARA.RICHTER48@EXAMPLE.COM,+49 494 3561030,U.S.A.,2024-01-11,116.98,1,False,Gift wrap requested
+ORD-1333,max wagner,max.wagner333@example.com,+49 799 9457586,,2025-03-06,53.65,9,0,
+ORD-1339,Emma Becker,emma.becker339@example.com,+49 977 5675466,Germany,2024/07/18,69.99,5,1,Gift wrap requested
+ORD-1024,Emma Schmidt,emma.schmidt24@example.com,+49 983 2931261,FR,05-18-2024,46.73,4,No,  Leave at front door  
+ORD-1141,Noah Wagner,NOAH.WAGNER141@EXAMPLE.COM,+49 273 1141744,France,2024/05/15,109.11,5,No,<b>Urgent</b>
+ORD-1155,  NINA MÜLLER  ,nina.muller155@example.com,0614-4157818,GERMANY,09.10.2024,72.79,5,0,N/A
+ORD-1303,Noah Weber,noah.weber303@example.com,+49 945 1668838,USA,2025/03/19,67.86,3,NO,  Leave at front door  
+ORD-1192,Paul Wagner,paul.wagner192@example.com,+49 803 5146638,DE,09.03.2025,106.43,5,NO,customer called re: delivery 😊
+ORD-1409,Max Hoffmann,max.hoffmann409@example.com,+49 938 7574507,,14.07.2024,38.22,-1,YES,
+ORD-1019,Sofia Schulz,SOFIA.SCHULZ19@EXAMPLE,+49 349 8026560,FR,2024-10-04,65.83,5,YES,
+ORD-1417,lea schmidt,lea.schmidt417@example.com,+49 950 8624658,GERMANY,07-15-2024,96.19,9,False,
+ORD-1051,Max Schulz,max.schulz51@example.com,+49 753 9448850,france,2025-01-19,114.48,6,Yes,customer called re: delivery 😊
+ORD-1039,Mia Wagner,mia.wagner39@example.com,+49 746 6969681,GERMANY,04/08/2024,85.66,2,false,  Leave at front door  
+ORD-1194,Nina Becker,nina.becker194@example.com,+49 688 4751595,Germany,29/04/2025,48.33,2,False,N/A
+ORD-1304,Jonas Richter,jonas.richter304@example.com,+49 565 3539987,DE,02/09/2024,"3,995.42",4,n,Gift wrap requested
+ORD-1189,Lea Weber,lea.weber189@example.com,+49 732 5732434,U.S.A.,2024/11/12,41.36,8,Yes,<b>Urgent</b>
+ORD-1412,Felix Hoffmann,felix.hoffmann412@example.com,+49 410 1634683,USA,2024-07-08,137.19,3,Yes,<b>Urgent</b>
+ORD-9005,Anna Koch  ,ANNA.KOCH166@EXAMPLE.COM,+49 238 3154791,Deutschland,10-27-2024,39.92,5,n,Gift wrap requested
+ORD-1343,Anna Becker,anna.becker343@example.com,+49 540 4984931,USA,2024-11-12,62.13,8,no,<b>Urgent</b>
+ORD-1215,Noah Schulz,noah.schulz215@example.com,+49 160 4157814,,2024/04/10,94.58,3,Yes,customer called re: delivery 😊
+ORD-1006,Laura Koch,laura.koch6@example.com,+49 504 3045148,FR,16.02.2024,56.23,5,Yes,Gift wrap requested
+ORD-1076,clara becker,clara.becker76@example.com,+49 805 8622815,FR,2024-01-09,121.18,3,False,<b>Urgent</b>
+ORD-1143,Max Richter,max.richter143@example.com,+49 654 1039412,Germany,22.01.2024,81.07,5,Yes,
+ORD-1048,Clara Richter,CLARA.RICHTER48@EXAMPLE.COM,+49 494 3561030,U.S.A.,2024-01-11,116.98,1,False,Gift wrap requested
+ORD-1047,emma koch,emma.koch47@example.com,0340-9583954,Fr.,14.06.2024,72.54,8,No,
+ORD-1071,Liam Wagner,liam.wagner71@example.com,,Deutschland,22.04.2025,80.36,9,No,
+ORD-1132,emma hoffmann,emma.hoffmann132@example,+49 316 5079630,usa,03-12-2024,90.9,8,No,<b>Urgent</b>
+ORD-1080,Clara Becker,clara.becker80@example.com,+49 879 3466687,United States,14.08.2024,148.88,3,1,  Leave at front door  
+ORD-1031,Lea Richter,lea.richter31@example.com,+49 545 5015406,usa,24.03.2024,72.3,4,NO,
+ORD-1012,Clara Hoffmann,CLARA.HOFFMANN12@EXAMPLE.COM,+49 168 5226001,Germany,01.02.2025,81.58,2,y,  Leave at front door  
+ORD-1378,Clara Koch,clara.koch378@example.com,,France,2025/05/10,93.18,-1,yes,customer called re: delivery 😊
+ORD-1250,Jonas Weber,jonas.weber250@example.com,+49 818 2016705,US,,122.49,5,NO,  Leave at front door  
+ORD-9003,Lea Fischer  ,LEA.FISCHER318@EXAMPLE.COM,+49 352 8903173,US,02-01-2024,112.73,8,,
+ORD-1282,Nina Schmidt,nina.schmidt282@example.com,0405-1213177,France,2025-04-22,55.54,2,No,customer called re: delivery 😊
+ORD-1116,Jonas Weber,jonas.weber116@example.com,+49 205 7491025,FR,13.02.2024,96.05,7,false,Gift wrap requested
+ORD-1026,Laura Richter,laura.richter26@example.com,+49 924 3642343,Germany,2024-08-05,72.18,6,Yes,Gift wrap requested
+ORD-1394,Anna Koch,anna.koch394@example.com,+49 286 1941857,GERMANY,,97.61,1,Yes,<b>Urgent</b>
+ORD-1196,clara fischer,clara.fischer196@example.com,+49 136 5573616,United States,01-23-2025,69.38,8,1,<b>Urgent</b>
+ORD-1225,  LAURA BECKER  ,laura.becker225@example.com,+49 706 3300962,usa,2025/02/11,69.97,3,true,  Leave at front door  
+ORD-1470,Felix Becker,felix.becker470@example.com,+49 547 5779714,United States,2024/09/16,82.5,9,True,Gift wrap requested
+ORD-1446,  ANNA KOCH  ,anna.koch446@example.com,+49 457 8135550,U.S.A.,2024/08/10,112.49,2,no,customer called re: delivery 😊
+ORD-1066,Max Becker,max.becker66@example.com,+49 306 3513677,germany,2024/03/06,104.32,9,y,N/A
+ORD-1457,Laura Richter,laura.richter457@example.com,+49 285 3543857,Germany,02/05/2025,103.08,4,,
+ORD-1046,Paul Schulz,paul.schulz46@example.com,,France,13.04.2025,55.31,5,No,
+ORD-1455,Liam Fischer,liam.fischer455@example.com,+49 801 7520333,Deutschland,08-11-2024,64.84,8,no,
+ORD-1324,Nina Schulz,nina.schulz324@example.com,+49 136 9891738,USA,2024/08/12,94.93,7,yes,N/A
+ORD-1170,Emma Fischer,emma.fischer170@example.com,+49 109 7074642,Deutschland,14.04.2024,95.34,5,y,Gift wrap requested
+ORD-1314,Lea Schulz,lea.schulz314@example.com,+49 145 9386232,GERMANY,06-20-2024,70.48,6,yes,N/A
+ORD-1427,Emma Schmidt,emma.schmidt427@example,+49 436 2055584,DE,02-20-2024,103.43,5,NO,  Leave at front door  
+ORD-1397,  MIA SCHMIDT  ,mia.schmidt397@example.com,+49 338 9364054,Fr.,2024/11/01,N/A,8,No,<b>Urgent</b>
+ORD-1305,Emma Müller,EMMA.MULLER305@EXAMPLE.COM,+49 582 8429124,usa,2024-08-05,87.27,4,yes,
+ORD-1094,Lea Wagner,lea.wagner94@example.com,+49 858 8206268,GERMANY,2025-03-27,51.69,3,Yes,customer called re: delivery 😊
+ORD-1280,Lea Wagner,lea.wagner280@example.com,0520-1609141,GERMANY,08/04/2024,85.93,4,1,customer called re: delivery 😊
+ORD-1069,Paul Koch,paul.koch69@example.com,,U.S.A.,03-02-2024,99.66,1,,Gift wrap requested
+ORD-1022,Noah Hoffmann,noah.hoffmann22@example.com,+49 616 6712464,U.S.A.,2024/10/09,106.34,5,,
+ORD-1078,  LAURA FISCHER  ,laura.fischer78@example.com,+49 577 7886323,Deutschland,10-30-2024,69.12,2,n,
+ORD-1321,Clara Hoffmann,clara.hoffmann321@example.com,+49 514 3726103,USA,2024/11/25,42.49,1,True,<b>Urgent</b>
+ORD-1477,Lea Weber,lea.weber477@example.com,0673-2737803,germany,04/03/2025,87.72,3,YES,  Leave at front door  
+ORD-1237,Jonas Fischer,jonas.fischer237@example.com,+49 856 5767618,GERMANY,10.05.2024,118.84,6,false,  Leave at front door  
+ORD-1305,Emma Müller,EMMA.MULLER305@EXAMPLE.COM,+49 582 8429124,usa,2024-08-05,87.27,4,yes,
+ORD-1299,Sofia Fischer,sofia.fischer299@example.com,+49 261 6856255,,25/07/2024,101.67,-1,y,Gift wrap requested
+ORD-1126,Max Schmidt,max.schmidt126@example.com,+49 716 5900589,De,2024/01/07,124.29,7,n,
+ORD-1229,Lea Wagner,lea.wagner229@example.com,+49 192 3642854,France,01-21-2024,769.47,6,n,
+ORD-9002,max richter  ,MAX.RICHTER302@EXAMPLE.COM,+49 323 3997795,usa,02.05.2024,75.46,1,no,<b>Urgent</b>
+ORD-1043,  FELIX WAGNER  ,felix.wagner43@example.com,,De,06-22-2024,104.05,3,,N/A
+ORD-1005,Clara Becker,CLARA.BECKER5@EXAMPLE.COM,+49 802 6794785,De,2024/07/20,99.03,8,True,customer called re: delivery 😊
+ORD-1329,Lea Schmidt,lea.schmidt329@example.com,+49 476 2705456,usa,,63.12,7,true,
+ORD-1065,Clara Koch,clara.koch65@example,,germany,12.03.2024,95.13,2,true,<b>Urgent</b>
+ORD-1350,Jonas Koch,jonas.koch350@example.com,,FR,03-24-2024,83.19,1,true,customer called re: delivery 😊
+ORD-1110,Nina Schulz,nina.schulz110@example.com,+49 819 4660453,DE,23/10/2024,104.13,9,yes,Gift wrap requested
+ORD-1256,Max Koch,max.koch256@example,+49 255 8149270,Fr.,09-10-2024,45.92,3,NO,
+ORD-1295,Emma Müller,emma.muller295@example.com,+49 366 8631165,,2024/07/04,N/A,1,Yes,<b>Urgent</b>
+ORD-1206,Liam Koch,liam.koch206@example.com,0703-3291851,germany,2024/04/28,12.62,5,False,
+ORD-1148,Laura Fischer,laura.fischer148@example.com,0729-3317433,Germany,20.11.2024,118.44,2,No,Gift wrap requested
+ORD-1007,Emma Richter,emma.richter7@example.com,0348-6684978,United States,2024/03/23,64.57,7,1,N/A
+ORD-1500,emma fischer,emma.fischer500@example.com,0172-7394409,United States,01-08-2024,20.96,5,True,<b>Urgent</b>
+ORD-1322,Anna Richter,anna.richter322@example.com,+49 525 6525271,Germany,2025-04-20,39.08,6,no,
+ORD-1260,Lukas Koch,lukas.koch260@example.com,+49 345 7494509,GERMANY,26/01/2024,47.49,2,NO,  Leave at front door  
+ORD-1123,Mia Müller,mia.muller123@example.com,+49 530 2259352,Germany,07-07-2024,124.87,1,true,<b>Urgent</b>
+ORD-1079,Laura Hoffmann,laura.hoffmann79@example.com,+49 436 9338249,Fr.,31/07/2024,82.17,9,n,Gift wrap requested
+ORD-1444,Liam Müller,liam.muller444@example.com,+49 205 3544053,germany,30.01.2024,142.39,9,true,Gift wrap requested
+ORD-1396,sofia hoffmann,sofia.hoffmann396@example.com,+49 424 3198703,Fr.,28.01.2024,153.45,4,0,<b>Urgent</b>
+ORD-1152,Jonas Wagner,jonas.wagner152@example.com,+49 649 4607055,France,2024-11-13,94.42,2,False,
+ORD-1318,Lea Fischer,lea.fischer318@example.com,+49 352 8903173,US,02-01-2024,112.73,8,,
+ORD-1164,Mia Fischer,mia.fischer164@example.com,+49 382 1598867,Deutschland,06.01.2025,74.93,4,0,
+ORD-1359,  MIA WEBER  ,mia.weber359@example.com,+49 596 3192903,FR,07.09.2024,108.85,8,yes,N/A
+ORD-1266,Max Hoffmann,max.hoffmann266@example.com,+49 476 9318039,Fr.,09-14-2024,78.94,1,True,Gift wrap requested
+ORD-1398,Anna Richter,anna.richter398@example.com,+49 898 1290869,USA,2025/04/09,5.45,7,YES,Gift wrap requested
+ORD-1344,Lukas Hoffmann,lukas.hoffmann344@example.com,+49 319 4625447,USA,01.04.2025,101.28,3,no,<b>Urgent</b>
+ORD-1279,Laura Weber,laura.weber279@example.com,+49 622 4462081,Germany,2024-07-23,114.07,6,,
+ORD-1144,Noah Koch,noah.koch144@example.com,+49 737 4704059,usa,2024-03-27,66.85,7,false,  Leave at front door  
+ORD-1315,Lea Becker,lea.becker315@example.com,+49 659 1486870,United States,2025-01-10,97.24,8,True,
+ORD-1494,Emma Weber,emma.weber494@example.com,+49 775 2572185,,2024-06-05,88.97,4,true,<b>Urgent</b>
+ORD-1200,Laura Fischer,laura.fischer200@example.com,+49 839 3145429,France,01-19-2024,34.43,9,Yes,
+ORD-1042,Nina Schulz,nina.schulz42@example.com,,,26/03/2024,57.2,9,y,<b>Urgent</b>
+ORD-1435,Lukas Koch,lukas.koch435@example.com,+49 515 9649462,Germany,18.09.2024,37.33,-1,YES,
+ORD-1428,  PAUL SCHULZ  ,PAUL.SCHULZ428@EXAMPLE.COM,0607-6742677,DE,2025/05/06,55.11,9,False,Gift wrap requested
+ORD-1356,Max Fischer,max.fischer356@example.com,+49 224 6297360,De,2025/01/30,86.86,5,YES,
+ORD-1232,Noah Becker,noah.becker232@example.com,+49 154 9080128,DE,15/12/2024,57.68,9,yes,<b>Urgent</b>
+ORD-1246,Lukas Richter,lukas.richter246@example.com,+49 656 5120409,Deutschland,2024/03/22,73.85,9,true,
+ORD-1403,Max Richter,max.richter403@example.com,+49 618 9241849,FR,2025/02/07,68.51,8,false,
+ORD-1355,Mia Richter,mia.richter355@example.com,+49 938 3606749,usa,2025-05-05,92.31,9,NO,
+ORD-1335,Lukas Koch,lukas.koch335@example.com,+49 224 3524850,FR,2024-05-21,95.2,9,True,customer called re: delivery 😊
+ORD-1264,Jonas Richter,jonas.richter264@example.com,+49 456 7764966,US,,123.62,7,1,
+ORD-1030,Anna Weber,anna.weber30@example.com,0909-5509402,Fr.,14.04.2025,98.4,2,True,<b>Urgent</b>
+ORD-1239,Laura Wagner,laura.wagner239@example.com,+49 305 7695496,france,2024/06/14,5400.98,5,y,N/A
+ORD-1251,emma koch,emma.koch251@example.com,+49 472 6721401,US,2024/06/07,104.11,8,True,Gift wrap requested
+ORD-1163,Noah Schmidt,NOAH.SCHMIDT163@EXAMPLE.COM,+49 352 6087655,GERMANY,2024-06-16,"3,786.99",7,yes,customer called re: delivery 😊
+ORD-1150,Paul Becker,paul.becker150@example.com,+49 526 2164027,USA,29/02/2024,87.08,9,true,
+ORD-1404,Emma Wagner,emma.wagner404@example.com,+49 979 3934294,US,09-06-2024,87.6,8,Yes,Gift wrap requested
+ORD-1400,Sofia Schulz,SOFIA.SCHULZ400@EXAMPLE.COM,+49 209 2792516,france,02.03.2025,83.67,1,Yes,customer called re: delivery 😊
+ORD-1095,Liam Koch,liam.koch95@example.com,+49 821 6214280,usa,01-24-2025,86.57,6,y,<b>Urgent</b>
+ORD-9006,Emma Wagner  ,EMMA.WAGNER245@EXAMPLE.COM,N/A,United States,03/01/2024,112.93,5,YES,<b>Urgent</b>
+ORD-1222,Clara Koch,clara.koch222@example.com,+49 389 2596490,France,18.03.2024,156.48,1,No,
+ORD-1086,Laura Hoffmann,LAURA.HOFFMANN86@EXAMPLE.COM,+49 119 7381324,france,2024-01-28,91.97,8,yes,
+ORD-1188,Laura Schulz,laura.schulz188@example.com,+49 638 6098715,Fr.,2024/01/04,92.86,2,Yes,  Leave at front door  
+ORD-1090,Paul Müller,paul.muller90@example.com,+49 263 9002048,US,28.04.2024,147.8,6,true,
+ORD-1346,Nina Wagner,nina.wagner346@example.com,+49 787 3098569,U.S.A.,16/01/2025,158.35,6,y,customer called re: delivery 😊
+ORD-1035,Jonas Schmidt,jonas.schmidt35@example,+49 800 3350259,United States,12-24-2024,2849.57,7,True,Gift wrap requested
+ORD-1218,Felix Koch,felix.koch218@example.com,+49 586 9824590,United States,2024/05/22,82.55,4,True,N/A
+ORD-1073,emma müller,emma.muller73@example.com,+49 669 8567141,DE,2024-02-22,87.71,7,NO,
+ORD-1306,Paul Fischer,paul.fischer306@example.com,+49 212 2642524,GERMANY,21.04.2025,119.96,8,,
+ORD-1221,Anna Müller,anna.muller221@example.com,+49 687 1225093,USA,05-29-2024,45.5,3,no,customer called re: delivery 😊
+ORD-1410,Anna Weber,anna.weber410@example.com,+49 505 9723733,germany,10-10-2024,61.09,-1,True,Gift wrap requested
+ORD-1483,Jonas Richter,jonas.richter483@example,+49 771 3021522,France,2025/03/23,80.12,6,,N/A
+ORD-1499,Paul Wagner,paul.wagner499@example.com,+49 899 8491485,De,30/03/2025,72.27,4,0,Gift wrap requested
+ORD-1013,Paul Schmidt,PAUL.SCHMIDT13@EXAMPLE.COM,+49 717 5281343,,14/06/2024,104.52,3,True,
+ORD-1199,Paul Weber,paul.weber199@example.com,+49 599 5863708,Deutschland,2025/02/05,101.23,5,No,
+ORD-1214,Lea Richter,lea.richter214@example.com,+49 546 4096598,germany,08.03.2024,N/A,1,Yes,<b>Urgent</b>
+ORD-1471,Lea Weber,lea.weber471@example.com,+49 492 3492217,Deutschland,12/05/2025,47.58,5,,
+ORD-1235,liam fischer,liam.fischer235@example.com,+49 101 1999846,USA,2024-09-11,48.52,1,n,
+ORD-1473,Noah Schmidt,NOAH.SCHMIDT473@EXAMPLE.COM,+49 633 3164912,usa,2024/04/23,80.68,6,false,<b>Urgent</b>
+ORD-1474,Lukas Hoffmann,lukas.hoffmann474@example.com,+49 145 6380946,Deutschland,05.05.2025,130.49,5,,<b>Urgent</b>
+ORD-1418,Noah Schulz,noah.schulz418@example,+49 620 9810051,GERMANY,2024-01-03,67.01,9,n,  Leave at front door  
+ORD-1097,Lukas Fischer,lukas.fischer97@example.com,+49 562 9702850,US,2025-03-04,8.0,8,YES,N/A
+ORD-1453,Lea Becker,lea.becker453@example.com,+49 510 8762942,germany,2024-07-12,32.44,2,y,customer called re: delivery 😊
+ORD-1298,Lukas Fischer,lukas.fischer298@example.com,+49 190 4464074,France,2024/05/12,52.71,6,yes,  Leave at front door  
+ORD-1064,  JONAS BECKER  ,jonas.becker64@example.com,+49 378 9982249,,23.01.2025,73.16,5,no,
+ORD-1223,Paul Schulz,paul.schulz223@example.com,+49 604 3255415,Fr.,30/01/2025,79.99,6,YES,
+ORD-1096,Lukas Schulz,lukas.schulz96@example.com,+49 800 7651385,USA,08.03.2024,77.44,3,Yes,<b>Urgent</b>
+ORD-1014,Lea Schulz,lea.schulz14@example.com,+49 945 4934366,,03-21-2024,49.86,8,0,<b>Urgent</b>
+ORD-1328,  LAURA HOFFMANN  ,laura.hoffmann328@example.com,+49 747 6306111,United States,2024-09-11,88.92,3,False,N/A
+ORD-1018,Laura Fischer,laura.fischer18@example.com,,france,01-25-2025,41.29,6,True,N/A
+ORD-1388,Mia Schulz,mia.schulz388@example.com,+49 382 5054146,FR,09.10.2024,60.99,8,false,
+ORD-1247,Max Weber,max.weber247@example.com,+49 869 3620199,FR,2024/05/07,76.02,-1,n,Gift wrap requested
+ORD-1416,Lea Becker,lea.becker416@example.com,+49 637 1941354,Fr.,2024-11-30,131.11,6,no,<b>Urgent</b>
+ORD-1208,Paul Richter,paul.richter208@example.com,+49 630 5040746,,17/07/2024,76.41,5,yes,
+ORD-1091,Emma Richter,emma.richter91@example.com,+49 613 9539566,france,2024/07/27,62.11,1,no,N/A
+ORD-1308,Jonas Hoffmann,jonas.hoffmann308@example.com,+49 286 2479555,DE,06.05.2024,113.21,4,False,
+ORD-1462,Jonas Richter,jonas.richter462@example.com,+49 281 5567104,France,04/02/2025,151.89,6,n,
+ORD-1345,Felix Fischer,felix.fischer345@example.com,+49 858 9424784,GERMANY,2025-05-04,47.75,9,YES,  Leave at front door  
+ORD-1447,Lea Müller,lea.muller447@example.com,+49 970 3599034,usa,04/06/2024,73.61,5,No,  Leave at front door  
+ORD-1386,  FELIX MÜLLER  ,felix.muller386@example.com,+49 781 1934338,France,02-17-2025,62.14,2,False,
+ORD-1040,Lukas Fischer,LUKAS.FISCHER40@EXAMPLE.COM,0684-6658706,GERMANY,12.02.2024,90.38,8,1,
+ORD-1087,Jonas Becker,jonas.becker87@example.com,,FR,2024/10/22,115.38,8,True,customer called re: delivery 😊
+ORD-1182,Noah Becker,noah.becker182@example.com,+49 533 5782131,US,01-19-2025,146.05,4,Yes,Gift wrap requested
+ORD-1366,Anna Fischer,anna.fischer366@example.com,+49 820 2506517,GERMANY,2024/09/02,77.79,3,NO,customer called re: delivery 😊
+ORD-1146,Lea Schmidt,lea.schmidt146@example.com,+49 804 3290335,United States,14.11.2024,94.86,5,NO,  Leave at front door  
+ORD-1159,Jonas Hoffmann,jonas.hoffmann159@example.com,+49 762 6024854,Fr.,2025/03/19,102.42,8,yes,<b>Urgent</b>
+ORD-1433,Liam Becker,liam.becker433@example.com,+49 720 6217709,De,2024/03/22,68.18,2,True,
+ORD-1392,Anna Müller,anna.muller392@example.com,0293-5267035,DE,10-19-2024,48.16,3,y,
+ORD-1393,Jonas Hoffmann,jonas.hoffmann393@example.com,+49 710 1242847,U.S.A.,04-17-2024,53.25,4,YES,
+ORD-1375,Mia Fischer,mia.fischer375@example.com,+49 430 4704311,germany,2024-04-19,N/A,6,YES,
+ORD-1201,Felix Weber,felix.weber201@example.com,0198-9384080,GERMANY,03/12/2024,42.29,6,no,N/A
+ORD-1293,Lea Richter,lea.richter293@example.com,N/A,germany,06.05.2024,75.65,1,n,  Leave at front door  
+ORD-1349,Anna Schulz,anna.schulz349@example.com,+49 468 3577702,USA,2024-04-19,71.31,3,,customer called re: delivery 😊
+ORD-1072,Noah Wagner,noah.wagner72@example.com,+49 931 5492482,France,13/01/2024,92.27,2,No,
+ORD-1408,Felix Richter,felix.richter408@example.com,+49 487 8206068,,11-12-2024,72.64,-1,No,Gift wrap requested
+ORD-1445,Lea Schmidt,LEA.SCHMIDT445@EXAMPLE.COM,0580-1623029,U.S.A.,2025-04-02,72.69,7,false,customer called re: delivery 😊
+ORD-1389,  CLARA RICHTER  ,clara.richter389@example.com,0100-1084984,United States,16/04/2024,75.51,7,0,
+ORD-1420,  SOFIA HOFFMANN  ,sofia.hoffmann420@example.com,+49 768 2359290,Germany,2025/03/02,24.58,2,0,
+ORD-1323,lea wagner,lea.wagner323@example.com,+49 259 1816258,United States,2024-12-05,96.23,6,NO,<b>Urgent</b>
+ORD-1496,Felix Fischer,felix.fischer496@example.com,+49 431 9107173,DE,2024/04/27,91.31,1,False,customer called re: delivery 😊
+ORD-1352,Anna Schmidt,anna.schmidt352@example.com,+49 224 7299033,U.S.A.,2025/01/22,51.56,2,n,Gift wrap requested
+ORD-1443,Noah Müller,NOAH.MULLER443@EXAMPLE.COM,+49 140 3798632,Fr.,2025-04-12,46.24,9,Yes,customer called re: delivery 😊
+ORD-1134,Sofia Richter,sofia.richter134@example.com,+49 132 1049260,GERMANY,2024-01-03,109.89,8,True,<b>Urgent</b>
+ORD-1061,Max Koch,max.koch61@example.com,,France,04-13-2025,43.96,1,y,customer called re: delivery 😊
+ORD-1402,Lukas Richter,LUKAS.RICHTER402@EXAMPLE.COM,+49 460 1560941,france,10.06.2024,67.7,1,true,customer called re: delivery 😊
+ORD-1169,  SOFIA WAGNER  ,sofia.wagner169@example.com,+49 734 7777695,Deutschland,12.07.2024,87.98,4,Yes,
+ORD-1101,Lukas Weber,lukas.weber101@example.com,+49 394 4905070,Fr.,08.07.2024,53.41,3,true,<b>Urgent</b>
+ORD-1020,Nina Becker,nina.becker20@example.com,+49 133 2258172,,02/05/2024,59.03,2,false,N/A
+ORD-1411,Felix Müller,felix.muller411@example.com,+49 692 4153822,Germany,2024-10-04,66.15,9,False,
+ORD-1495,Noah Hoffmann,noah.hoffmann495@example.com,+49 217 1129908,Fr.,2024/08/07,111.87,8,no,customer called re: delivery 😊
+ORD-1265,Lea Fischer,lea.fischer265@example,+49 609 3409067,Germany,14.01.2025,47.67,2,No,  Leave at front door  
+ORD-1277,Max Weber,max.weber277@example.com,+49 439 8244869,USA,2024/12/25,82.20,6,n,
+ORD-1009,Lea Wagner,LEA.WAGNER9@EXAMPLE.COM,+49 783 2751748,usa,2024/06/30,95.96,5,no,  Leave at front door  
+ORD-1364,  LAURA RICHTER  ,laura.richter364@example.com,+49 807 7130694,USA,20/02/2025,61.16,9,true,<b>Urgent</b>
+ORD-1310,Noah Müller,NOAH.MULLER310@EXAMPLE.COM,+49 646 1645796,Fr.,2024-08-20,93.68,5,false,  Leave at front door  
+ORD-1284,Lea Fischer,lea.fischer284@example.com,+49 350 5302464,FR,11/04/2024,44.73,5,n,N/A
+ORD-9000,Max Fischer  ,MAX.FISCHER356@EXAMPLE.COM,+49 224 6297360,De,2025/01/30,86.86,5,YES,
+ORD-1093,Anna Richter,anna.richter93@example.com,0146-4636833,Deutschland,07.04.2025,32.66,8,yes,N/A
+ORD-1253,  MAX BECKER  ,max.becker253@example.com,+49 248 6932410,DE,28/12/2024,135.45,3,no,  Leave at front door  
+ORD-1033,Noah Schmidt,noah.schmidt33@example.com,N/A,GERMANY,25/04/2025,96.99,5,y,customer called re: delivery 😊
+ORD-1136,Emma Fischer,EMMA.FISCHER136@EXAMPLE.COM,+49 863 3203944,DE,2024-01-29,107.48,9,No,<b>Urgent</b>
+ORD-1023,Jonas Hoffmann,jonas.hoffmann23@example.com,+49 814 3735550,De,10-28-2024,71.13,1,false,N/A
+ORD-1063,Laura Weber,laura.weber63@example.com,,,26/10/2024,51.79,3,Yes,  Leave at front door  
+ORD-1149,  FELIX FISCHER  ,felix.fischer149@example,+49 233 5154925,FR,09-11-2024,95.46,9,false,<b>Urgent</b>
+ORD-1216,Lea Wagner,lea.wagner216@example.com,+49 507 9668297,USA,13.11.2024,121.38,5,,N/A
+ORD-1438,nina müller,nina.muller438@example,+49 827 4734122,france,02.05.2025,99.06,6,Yes,
+ORD-1450,Paul Richter,paul.richter450@example.com,+49 977 6571995,US,2025-02-25,36.84,6,0,
+ORD-1258,Emma Schulz,emma.schulz258@example.com,+49 625 4493573,DE,2024/03/04,92.46,1,Yes,customer called re: delivery 😊
+ORD-1053,  ANNA RICHTER  ,anna.richter53@example.com,+49 598 5921229,,2024-07-04,60.36,5,YES,N/A
+ORD-1439,Lukas Hoffmann,lukas.hoffmann439@example.com,N/A,france,03-11-2025,78.59,4,yes,
+ORD-1174,  LUKAS SCHMIDT  ,lukas.schmidt174@example.com,+49 452 3957334,France,10.02.2024,88.94,1,y,<b>Urgent</b>
+ORD-1036,Sofia Koch,sofia.koch36@example.com,+49 344 1713281,USA,2024/02/18,74.83,2,Yes,customer called re: delivery 😊
+ORD-1179,Noah Fischer,noah.fischer179@example.com,0673-6005557,USA,20/11/2024,77.4,8,Yes,N/A
+ORD-1168,Lea Weber,lea.weber168@example,+49 794 4820235,Germany,06-04-2024,4947.62,2,0,
+ORD-1227,mia koch,mia.koch227@example.com,+49 686 3870542,france,2025-04-22,94.42,9,Yes,
+ORD-1121,  NOAH SCHMIDT  ,noah.schmidt121@example.com,,De,10/07/2024,129.44,2,n,  Leave at front door  
+ORD-1451,Lukas Hoffmann,lukas.hoffmann451@example.com,0815-3701811,germany,29/09/2024,90.32,9,false,  Leave at front door  
+ORD-1276,liam schulz,liam.schulz276@example.com,+49 768 5102263,USA,2024-01-12,N/A,9,Yes,
+ORD-1045,max becker,max.becker45@example.com,+49 803 1584609,Germany,02-11-2024,144.9,7,No,customer called re: delivery 😊
+ORD-1301,lukas müller,lukas.muller301@example.com,+49 886 7723677,germany,18.06.2024,100.88,7,n,Gift wrap requested
+ORD-1325,  LEA RICHTER  ,lea.richter325@example.com,0991-5075807,DE,22/09/2024,70.52,2,0,Gift wrap requested
+ORD-1077,Laura Hoffmann,laura.hoffmann77@example.com,+49 845 3254618,United States,02/02/2025,20.58,4,yes,
+ORD-1209,Clara Becker,clara.becker209@example.com,0268-7113903,United States,12/02/2024,100.74,5,1,Gift wrap requested
+ORD-1369,  LIAM WAGNER  ,LIAM.WAGNER369@EXAMPLE.COM,0492-8656421,Fr.,22/01/2025,79.47,4,yes,N/A
+ORD-1395,Emma Schulz,emma.schulz395@example.com,+49 221 6863897,DE,03-06-2025,64.77,4,y,Gift wrap requested
+ORD-1213,Anna Müller,anna.muller213@example.com,+49 635 1542614,france,07-15-2024,73.29,2,y,Gift wrap requested
+ORD-1268,Emma Wagner,emma.wagner268@example.com,0455-2440124,usa,07/12/2024,93.2,4,no,
+ORD-1312,mia richter,mia.richter312@example.com,+49 835 8352185,france,2025-01-05,33.30,8,True,customer called re: delivery 😊
+ORD-1217,  LIAM HOFFMANN  ,liam.hoffmann217@example.com,+49 477 8986551,france,2025/04/24,84.47,-1,no,<b>Urgent</b>
+ORD-1465,Noah Müller,noah.muller465@example.com,+49 950 8644489,Fr.,08.07.2024,78.48,2,1,
+ORD-1010,Nina Koch,nina.koch10@example.com,+49 591 2388605,US,2025/01/06,149.25,7,yes,customer called re: delivery 😊
+ORD-1432,Paul Koch,paul.koch432@example.com,+49 121 9460017,,2024-09-17,40.45,4,yes,Gift wrap requested
+ORD-1452,Nina Wagner,nina.wagner452@example.com,0973-4941508,US,2024-12-18,5,5,false,N/A
+ORD-1286,Max Müller,max.muller286@example.com,+49 140 1077235,usa,2024-08-28,106.73,3,0,Gift wrap requested
+ORD-1296,laura hoffmann,laura.hoffmann296@example.com,+49 783 1271451,,21.01.2025,132.65,6,YES,  Leave at front door  
+ORD-1105,Lukas Richter,lukas.richter105@example.com,+49 578 7896550,FR,2024/11/12,64.08,2,yes,
+ORD-1313,Max Schulz,max.schulz313@example.com,+49 237 8458704,US,05.04.2025,50.13,6,false,customer called re: delivery 😊
+ORD-1464,Sofia Koch,sofia.koch464@example.com,+49 181 5247470,DE,22.04.2024,114.86,6,NO,N/A
+ORD-1278,Sofia Fischer,sofia.fischer278@example.com,+49 454 6639928,US,06-08-2024,180.37,6,True,<b>Urgent</b>
+ORD-1092,  CLARA MÜLLER  ,clara.muller92@example.com,+49 435 9332355,Germany,18/09/2024,51.63,1,YES,<b>Urgent</b>
+ORD-1183,Max Hoffmann,max.hoffmann183@example.com,,,2025/03/30,62.39,2,Yes,
+ORD-1316,Lukas Weber,lukas.weber316@example.com,+49 290 2895757,De,06/04/2025,54.93,3,,N/A
+ORD-1488,Lukas Richter,lukas.richter488@example.com,+49 232 4501720,,16.05.2024,66.51,4,true,Gift wrap requested
+ORD-1173,Sofia Weber,sofia.weber173@example.com,+49 990 6858530,U.S.A.,2024-03-11,127.11,8,,
+ORD-1233,Liam Wagner,liam.wagner233@example.com,+49 371 5414608,United States,16/07/2024,104.42,2,true,  Leave at front door  
+ORD-1341,Lea Schulz,lea.schulz341@example.com,+49 648 4263058,Fr.,,109.17,8,Yes,  Leave at front door  
+ORD-1037,  EMMA BECKER  ,emma.becker37@example.com,+49 509 7336287,Deutschland,04-11-2024,98.03,8,yes,<b>Urgent</b>
+ORD-1157,  FELIX MÜLLER  ,felix.muller157@example.com,+49 807 4084317,france,2024-10-01,50.74,5,false,
+ORD-1003,Max Schulz,max.schulz3@example.com,+49 761 7850256,U.S.A.,12-24-2024,N/A,8,y,Gift wrap requested
+ORD-1243,Jonas Schmidt,jonas.schmidt243@example.com,+49 128 2382004,germany,25.02.2024,17.58,5,yes,N/A
+ORD-1309,Anna Weber,anna.weber309@example,+49 206 2413655,US,03.04.2025,111.59,9,YES,  Leave at front door  
+ORD-1290,Laura Wagner,laura.wagner290@example.com,+49 956 6297450,United States,2024/02/05,93.67,9,NO,<b>Urgent</b>
+ORD-1049,Paul Schulz,paul.schulz49@example.com,+49 905 5885443,US,,53.93,3,True,customer called re: delivery 😊
+ORD-1415,mia weber,mia.weber415@example,+49 331 5735656,U.S.A.,2025/02/17,104.86,2,True,N/A
+ORD-1422,Lukas Hoffmann,lukas.hoffmann422@example.com,+49 397 8925275,FR,03-15-2025,145.11,8,yes,N/A
+ORD-1142,Clara Schmidt,clara.schmidt142@example.com,+49 981 7744815,United States,01.11.2024,96.78,-1,Yes,<b>Urgent</b>
+ORD-1224,Emma Müller,emma.muller224@example.com,+49 494 8748702,USA,26/08/2024,122.55,6,false,<b>Urgent</b>
+ORD-1353,Liam Schmidt,LIAM.SCHMIDT353@EXAMPLE.COM,+49 450 5055400,GERMANY,14.05.2025,57.61,9,yes,N/A
+ORD-1184,Liam Becker,liam.becker184@example.com,+49 864 4457961,Fr.,2024/06/19,58.34,1,n,  Leave at front door  
+ORD-1332,Lea Müller,lea.muller332@example.com,+49 117 8986169,france,12/06/2024,128.27,2,YES,Gift wrap requested
+ORD-1091,Emma Richter,emma.richter91@example.com,+49 613 9539566,france,2024/07/27,62.11,1,no,N/A
+ORD-1454,Noah Müller,noah.muller454@example.com,+49 451 2026705,United States,02-14-2024,52.4,6,,<b>Urgent</b>
+ORD-1161,Laura Fischer,LAURA.FISCHER161@EXAMPLE.COM,0852-4455334,Germany,2024-09-04,103.37,1,0,<b>Urgent</b>
+ORD-1337,Noah Koch,noah.koch337@example.com,,Germany,21/04/2025,19.59,7,,  Leave at front door  
+ORD-1401,Laura Wagner,laura.wagner401@example.com,,GERMANY,13.05.2025,57.97,2,Yes,Gift wrap requested
+ORD-1220,Max Fischer,max.fischer220@example.com,+49 576 9855930,Fr.,,108.55,6,,  Leave at front door  
+ORD-1100,lea hoffmann,lea.hoffmann100@example.com,+49 309 4044131,Fr.,02/07/2024,110.91,7,False,
+ORD-1381,Laura Becker,laura.becker381@example.com,+49 272 6554408,germany,2024/04/20,74.1,9,NO,
+ORD-1236,Laura Wagner,laura.wagner236@example.com,+49 399 4691210,,2024/08/03,74.47,5,No,
+ORD-1459,max koch,max.koch459@example.com,+49 312 6067010,France,2024/01/25,78.88,9,n,  Leave at front door  
+ORD-1479,Felix Schulz,felix.schulz479@example.com,+49 963 7344150,usa,04.07.2024,98.79,6,,N/A
+ORD-1118,Lea Müller,LEA.MULLER118@EXAMPLE.COM,+49 399 7644081,USA,2025-03-25,92.03,6,NO,
+ORD-1342,Noah Schmidt,noah.schmidt342@example.com,+49 867 3953110,france,10/06/2024,114.22,7,n,
+ORD-1002,Laura Hoffmann,LAURA.HOFFMANN2@EXAMPLE.COM,+49 177 7276311,Deutschland,04-10-2024,45.93,1,Yes,
+ORD-1114,Noah Fischer,noah.fischer114@example.com,+49 569 7549738,germany,16/01/2025,97.42,5,yes,N/A
+ORD-1491,Max Hoffmann,max.hoffmann491@example.com,+49 772 1981094,FR,2025-02-11,49.56,4,n,
+ORD-1175,Jonas Richter,jonas.richter175@example.com,0521-9270380,,16.03.2024,56.77,3,n,customer called re: delivery 😊
+ORD-1254,Noah Weber,noah.weber254@example.com,0385-2117592,france,2025/03/21,6275.94,3,False,<b>Urgent</b>
+ORD-1472,Emma Koch,emma.koch472@example.com,+49 529 9295532,France,2024-07-29,95.82,7,true,Gift wrap requested
+ORD-1456,Noah Weber,noah.weber456@example.com,+49 650 1780854,GERMANY,01-18-2024,98.87,8,false,Gift wrap requested
+ORD-1441,Clara Richter,clara.richter441@example.com,+49 993 5306749,US,2025/04/24,94.81,2,1,<b>Urgent</b>
+ORD-1185,Noah Hoffmann,noah.hoffmann185@example.com,+49 458 9983853,Germany,03.04.2025,86.53,-1,true,Gift wrap requested
+ORD-1166,Anna Koch,anna.koch166@example.com,+49 238 3154791,Deutschland,10-27-2024,39.92,5,n,Gift wrap requested
+ORD-1486,  SOFIA WEBER  ,sofia.weber486@example.com,+49 893 7548862,France,15.01.2025,108.33,8,YES,
+ORD-1373,Lea Schulz,lea.schulz373@example,+49 763 6287905,FR,2024-05-08,86.12,2,Yes,  Leave at front door  
+ORD-1275,noah schmidt,noah.schmidt275@example.com,+49 817 5525924,USA,2024/02/19,127.82,-1,Yes,
+ORD-1193,Felix Koch,felix.koch193@example.com,+49 758 8282971,,,59.88,9,y,
+ORD-1001,  CLARA SCHMIDT  ,clara.schmidt1@example.com,+49 180 7965603,US,2024/11/23,N/A,4,y,customer called re: delivery 😊
+ORD-1055,Felix Wagner,felix.wagner55@example.com,+49 361 6596739,France,09-14-2024,83.78,9,False,customer called re: delivery 😊
+ORD-1376,Lea Schmidt,lea.schmidt376@example.com,,FR,02-29-2024,99.19,4,yes,Gift wrap requested
+ORD-1029,Lea Koch,lea.koch29@example.com,,US,2025/01/20,99.61,7,YES,Gift wrap requested
+ORD-1207,Liam Schulz,liam.schulz207@example.com,+49 412 8016494,,02/03/2025,72.84,7,,
+ORD-1384,Noah Becker,noah.becker384@example.com,+49 123 5774648,U.S.A.,2024-01-25,50.52,4,1,
+ORD-1406,liam wagner,liam.wagner406@example.com,+49 388 2951727,DE,06/04/2024,N/A,8,Yes,Gift wrap requested
+ORD-1050,Mia Richter,mia.richter50@example.com,+49 197 6993899,usa,2024/12/02,83.39,7,0,N/A
+ORD-1351,Liam Koch,liam.koch351@example.com,+49 402 5090161,usa,2025/02/02,128.35,3,false,N/A
+ORD-1021,Lea Hoffmann,lea.hoffmann21@example.com,+49 688 5239865,U.S.A.,2025-03-03,74.95,6,no,customer called re: delivery 😊
+ORD-1294,Noah Müller,noah.muller294@example.com,+49 865 4374970,De,19/10/2024,59.13,7,False,Gift wrap requested
+ORD-1177,Sofia Schmidt,sofia.schmidt177@example.com,+49 362 2749483,De,2024/09/02,119.43,7,False,customer called re: delivery 😊
+ORD-1336,Felix Weber,felix.weber336@example.com,+49 918 7673952,FR,04-11-2024,103.48,5,yes,
+ORD-1380,Lukas Müller,lukas.muller380@example.com,+49 886 9576780,Fr.,2025-05-02,11.47,5,NO,Gift wrap requested
+ORD-1034,Max Schmidt,max.schmidt34@example.com,+49 729 5116756,US,12.05.2024,123.98,3,0,customer called re: delivery 😊
+ORD-1172,noah becker,noah.becker172@example.com,+49 989 9622106,,04.10.2024,58.37,8,Yes,  Leave at front door  
+ORD-1008,Laura Fischer,laura.fischer8@example.com,+49 161 9736281,Deutschland,10/08/2024,72.15,9,yes,
+ORD-1319,Jonas Müller,jonas.muller319@example.com,,Germany,2024-11-12,91.69,2,False,customer called re: delivery 😊
+ORD-1153,Clara Hoffmann,clara.hoffmann153@example.com,+49 467 8561033,US,,22.81,6,,
+ORD-1107,  LIAM WEBER  ,liam.weber107@example.com,+49 873 9270459,usa,2024/03/07,120.14,6,yes,Gift wrap requested
+ORD-1414,Emma Hoffmann,emma.hoffmann414@example.com,+49 292 8024472,Fr.,08/10/2024,83.51,5,YES,Gift wrap requested
+ORD-1098,Paul Schmidt,paul.schmidt98@example.com,+49 446 7175488,FR,15/11/2024,93.88,1,NO,
+ORD-1111,Lukas Schulz,lukas.schulz111@example,+49 814 9382341,US,18.04.2025,85.98,7,true,  Leave at front door  
+ORD-1361,Paul Richter,paul.richter361@example.com,+49 185 7150562,US,2024/12/29,114.21,3,True,<b>Urgent</b>
+ORD-1070,Liam Fischer,liam.fischer70@example.com,,GERMANY,05-30-2024,115.08,5,NO,customer called re: delivery 😊
+ORD-1347,Paul Weber,paul.weber347@example.com,+49 510 7298501,US,2024-04-30,89.50,6,no,
+ORD-1436,Clara Hoffmann,clara.hoffmann436@example.com,+49 225 6168061,FR,2024/04/04,28.66,2,0,Gift wrap requested
+ORD-1130,nina schulz,nina.schulz130@example.com,0852-1388971,FR,02-23-2024,4457.36,6,false,  Leave at front door  
+ORD-1317,Laura Schmidt,LAURA.SCHMIDT317@EXAMPLE.COM,+49 674 7785626,usa,02.01.2024,44.06,3,y,
+ORD-1448,  SOFIA MÜLLER  ,sofia.muller448@example.com,+49 357 2781425,DE,2025/04/27,124.86,7,1,customer called re: delivery 😊
+ORD-1259,Liam Schulz,liam.schulz259@example.com,+49 891 4735418,France,2024-09-25,52.53,2,NO,N/A
+ORD-1323,lea wagner,lea.wagner323@example.com,+49 259 1816258,United States,2024-12-05,96.23,6,NO,<b>Urgent</b>
+ORD-1151,Noah Weber,noah.weber151@example.com,+49 349 1840683,GERMANY,01/06/2024,59.63,8,No,N/A
+ORD-1475,Max Müller,max.muller475@example.com,+49 906 3545612,Fr.,2024-08-25,75.23,8,YES,Gift wrap requested
+ORD-1338,Clara Müller,clara.muller338@example.com,+49 329 3769415,U.S.A.,2024-11-08,116.37,7,Yes,customer called re: delivery 😊
+ORD-1027,Felix Hoffmann,felix.hoffmann27@example,+49 554 8055083,France,13/05/2025,75.72,6,yes,Gift wrap requested
+ORD-1480,Emma Schulz,emma.schulz480@example.com,+49 830 4323991,De,09/09/2024,46.41,5,False,Gift wrap requested
+ORD-1399,Mia Wagner,mia.wagner399@example.com,+49 196 1457756,france,,17.51,4,no,N/A
+ORD-1424,Clara Koch,clara.koch424@example.com,+49 796 2347835,GERMANY,05.09.2024,92.73,3,NO,Gift wrap requested
+ORD-1481,Max Becker,MAX.BECKER481@EXAMPLE.COM,+49 513 5791876,germany,17.04.2024,31.97,4,1,customer called re: delivery 😊
+ORD-1423,Max Hoffmann,max.hoffmann423@example.com,+49 608 1524436,Germany,2024-05-15,N/A,4,true,customer called re: delivery 😊
+ORD-1120,Sofia Becker,sofia.becker120@example.com,+49 241 9651678,usa,2024-03-14,114.99,5,True,N/A
+ORD-1257,Lukas Becker,lukas.becker257@example.com,+49 103 9317493,germany,01-09-2024,138.93,6,y,  Leave at front door  
+ORD-1250,Jonas Weber,jonas.weber250@example.com,+49 818 2016705,US,,122.49,5,NO,  Leave at front door  
